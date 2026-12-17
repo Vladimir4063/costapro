@@ -1,0 +1,6 @@
+{
+  "name": "CostaPro — Servicios electro-gas",
+  "description": "Construcción, electricidad matriculada y plomería y gas en Pinamar, Cariló, Ostende y Valeria del Mar. Guardia de urgencias 24 hs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

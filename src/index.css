@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-light-primary: #003441;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #0F4C5C;
+  --color-light-on-primary-container: #87BBCE;
+  --color-light-secondary: #7B5800;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FDC34D;
+  --color-light-on-secondary-container: #715000;
+  --color-light-tertiary: #482700;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-surface: #F9F9FA;
+  --color-light-on-background: #191C1D;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F3F4F5;
+  --color-light-surface-container: #EDEEEF;
+  --color-light-surface-container-high: #E7E8E9;
+  --color-light-on-surface: #191C1D;
+  --color-light-on-surface-variant: #40484B;
+  --color-light-outline: #70787C;
+  --color-light-outline-variant: #C0C8CB;
+  --color-light-inverse-surface: #2E3132;
+  --color-light-inverse-on-surface: #F0F1F2;
+
+  --font-display: "Outfit", sans-serif;
+  --font-headline: "Outfit", sans-serif;
+  --font-title: "Work Sans", sans-serif;
+  --font-body: "Work Sans", sans-serif;
+  --font-label: "Work Sans", sans-serif;
+  --font-mono: "Roboto Mono", monospace;
+}
+
+@layer base {
+  html {
+    font-family: "Work Sans", sans-serif;
+    background-color: #F9F9FA;
+    color: #191C1D;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

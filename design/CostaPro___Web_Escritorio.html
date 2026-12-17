@@ -1,0 +1,397 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CostaPro — Servicios electro-gas</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c35778f25cf7af6e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#003441',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F4C5C',
+        'light-on-primary-container': '#87BBCE',
+        'light-secondary': '#7B5800',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDC34D',
+        'light-on-secondary-container': '#715000',
+        'light-tertiary': '#482700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#623D13',
+        'light-on-tertiary-container': '#DDA975',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FA',
+        'light-on-background': '#191C1D',
+        'light-surface': '#F9F9FA',
+        'light-surface-dim': '#D9DADB',
+        'light-surface-bright': '#F9F9FA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F5',
+        'light-surface-container': '#EDEEEF',
+        'light-surface-container-high': '#E7E8E9',
+        'light-surface-container-highest': '#E1E2E4',
+        'light-on-surface': '#191C1D',
+        'light-surface-variant': '#DCE4E7',
+        'light-on-surface-variant': '#40484B',
+        'light-outline': '#70787C',
+        'light-outline-variant': '#C0C8CB',
+        'light-inverse-surface': '#2E3132',
+        'light-inverse-on-surface': '#F0F1F2',
+        'light-inverse-primary': '#9ACEE1',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#9ACEE1',
+        'dark-on-primary': '#003542',
+        'dark-primary-container': '#0F4C5C',
+        'dark-on-primary-container': '#87BBCE',
+        'dark-secondary': '#F7BD48',
+        'dark-on-secondary': '#412D00',
+        'dark-secondary-container': '#BA880F',
+        'dark-on-secondary-container': '#2F1F00',
+        'dark-tertiary': '#F3BC87',
+        'dark-on-tertiary': '#492901',
+        'dark-tertiary-container': '#623D13',
+        'dark-on-tertiary-container': '#DDA975',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111415',
+        'dark-on-background': '#E1E2E4',
+        'dark-surface': '#111415',
+        'dark-surface-dim': '#111415',
+        'dark-surface-bright': '#37393B',
+        'dark-surface-container-lowest': '#0C0F10',
+        'dark-surface-container-low': '#191C1D',
+        'dark-surface-container': '#1D2021',
+        'dark-surface-container-high': '#282A2B',
+        'dark-surface-container-highest': '#333536',
+        'dark-on-surface': '#E1E2E4',
+        'dark-surface-variant': '#40484B',
+        'dark-on-surface-variant': '#C0C8CB',
+        'dark-outline': '#8A9295',
+        'dark-outline-variant': '#40484B',
+        'dark-inverse-surface': '#E1E2E4',
+        'dark-inverse-on-surface': '#2E3132',
+        'dark-inverse-primary': '#306576',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"Work Sans"', 'sans-serif'],
+        'body': ['"Work Sans"', 'sans-serif'],
+        'label': ['"Work Sans"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.6px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.3px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&amp;family=Roboto+Mono:wght@500&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="#inicio" class="flex items-baseline gap-gutter-sm">
+          <span class="font-display text-headline-md text-light-primary" data-design-text-token="headline-md">CostaPro</span>
+          <span class="font-mono text-mono-md text-light-secondary uppercase" data-design-text-token="mono-md">ELECTRO-GAS</span>
+        </a>
+
+        <nav aria-label="Navegación principal" class="flex items-center gap-gutter-xl">
+          <a href="#especialidades" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Especialidades</a>
+          <a href="#trayectoria" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Trayectoria</a>
+          <a href="#sectores" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Sectores</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <a href="https://wa.me/5492254418920" data-component-id="button-secondary-nav" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-surface-container-lowest text-light-primary border border-light-outline-variant px-gutter-md py-gutter-sm rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:border-light-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">WhatsApp</span>
+          </a>
+
+          <a href="tel:+5492254418920" data-component-id="button-with-icon-nav" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+            <span data-design-text-token="label-lg">Urgencias 24 hs</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="inicio" class="flex-1">
+
+      <!-- Hero Section -->
+      <section class="relative bg-light-inverse-surface overflow-hidden">
+        <div class="relative min-h-[620px] flex items-end">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB-24Tmmml6igqy5fedFIaAPIntsD9QUqX4YvO1R15y9qJLFl7h5WCaSOCRg1T6dNPrq6coFYaF6AC3QLNhtf-PaVmQ0L_7HmJkVysQwgPrX3uCYW_lQoF-dhMV113C6Y0YIwNBle0pe5e5DPrEForgC9_XzC3xncMlGV-GM56uiIAlj09V2EWN7KjNr7iINMBuDDFnUgylJ6S56Z6zwDNk6G2WXLlW9AAAN5nfdK_E2qb-Oo91h7ZG9zuO" alt="Residencia moderna entre pinos en Pinamar con iluminación arquitectónica" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="e119fffc01305cb7===../../images/hero_coastal_villa.jpg">
+          <div class="absolute inset-0 bg-gradient-to-t from-light-on-background/90 via-light-on-background/45 to-transparent"></div>
+
+          <div class="relative z-10 max-w-7xl mx-auto w-full px-gutter-lg py-section-sm">
+            <div class="max-w-2xl flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-sm bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs rounded-sm font-mono text-mono-md">
+                  <span data-design-text-token="mono-md">GUARDIA 24 HS · PINAMAR</span>
+                </span>
+                <span class="font-mono text-mono-md text-light-inverse-on-surface tabular-nums" data-design-text-token="mono-md">MAT. 4821-E · 3190-P</span>
+              </div>
+
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-primary text-balance">Construcción y servicios matriculados en la costa.</h1>
+
+              <p class="font-body text-body-lg text-light-inverse-on-surface text-pretty max-w-prose" data-design-text-token="body-lg">
+                +25 años construyendo en Pinamar, ahora con matrícula habilitante en electricidad y plomería.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+                <a href="tel:+5492254418920" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-gutter-md rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                  <span data-design-text-token="label-lg">Llamar urgencias 24 hs</span>
+                </a>
+
+                <a href="https://wa.me/5492254418920" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-surface-container-lowest text-light-primary px-gutter-lg py-gutter-md rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg">Escribir por WhatsApp</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Especialidades (3-Column Visual Split) -->
+      <section id="especialidades" class="max-w-7xl mx-auto px-gutter-lg py-section-lg">
+        <div class="flex items-end justify-between gap-gutter-lg pb-gutter-lg border-b border-light-outline-variant mb-gutter-xl">
+          <div>
+            <span class="font-mono text-mono-md text-light-secondary uppercase" data-design-text-token="mono-md">ESPECIALIDADES</span>
+            <h2 class="font-headline text-display-md text-light-on-surface mt-gutter-xs" data-design-text-token="display-md">Tres áreas, un mismo equipo</h2>
+          </div>
+          <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">OBRA · AEA · COPA</span>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Construcción y reformas -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-none flex flex-col h-full">
+            <div class="w-full h-64 overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDKA4n3lL44rJzOddsEaKmpfZ78db3ag3aGocvE3p01f_vOBreS3AoESzbWw6yfv27EVsZUzQ81NVagEHjzDGCWbD0CZEvmXHpxFRfTZilQkyg8A2mFI5qLAlunvL1ZMRDNHKrAJC6zrBAIzW4MYyMUGjOZfR4o1-q81tzhvVS552t2agyeNkD2iwlgIOen1h4N6Nr3viXeVuGJhwJ7no8X2qkLCVpJT7Nb7rK9cAIrK-ctTjlgoeX-AvsjmIty" alt="Reforma y obra residencial en hormigón y madera en Pinamar" class="w-full h-full object-cover" data-stitch-original-src="69cf9dc3ab70b28b===../../images/service_construction.jpg">
+            </div>
+            <header class="p-gutter-lg pb-gutter-sm flex items-baseline justify-between gap-gutter-md">
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Construcción y reformas</h3>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-secondary tabular-nums">+25 AÑOS</span>
+            </header>
+            <div class="px-gutter-lg pb-gutter-lg">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Obra nueva, ampliaciones, albañilería estructural y refacciones integrales resistentes al clima marino.
+              </p>
+            </div>
+          </article>
+
+          <!-- Electricidad -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-none flex flex-col h-full">
+            <div class="w-full h-64 overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCP8OSz8Ay5T1PM2p4NCzPoRnXQwZbph78sQS1E7PcF8MxehGIIrcz4gv3HzcJ2UKuYKl7EEzIlkPIK01ZyEg8aVpdKyqRBKMuZNoK0qVK3PaWjrcjni2qqR_y2KMSwhqH0XHwLdh46dbGPowQJacz5jvUuMEztKPWnPx-YZY8-wBIKiQuW5UzlTWOhAz2DiVTn-l1FeP-1c45KQ3oXkCZv_nyjjrIw9ALoB2Dhg-F3nIlohBTHmiM364g7" alt="Tablero eléctrico residencial armado con cableado prolijo y protecciones térmicas" class="w-full h-full object-cover" data-stitch-original-src="f14f9a3ce19bc64f===../../images/service_electrical.jpg">
+            </div>
+            <header class="p-gutter-lg pb-gutter-sm flex items-baseline justify-between gap-gutter-md">
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Electricidad</h3>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-secondary tabular-nums">MAT. 4821-E</span>
+            </header>
+            <div class="px-gutter-lg pb-gutter-lg">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Tableros generales, puesta a tierra, iluminación exterior y grupos electrógenos.
+              </p>
+            </div>
+          </article>
+
+          <!-- Plomería y gas -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-none flex flex-col h-full">
+            <div class="w-full h-64 overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrChVko-K6EjT6fVZUTok7PTU9ctsO8PJMYN2VHT9xEYPv8EevTdEAbYYOu1hmVJQ0Y1sm8muCPIgSZf_tljBlJ0UDuxHrkG3tSWf6dXWzXZ1Hf7c9LHFREln5_OrFxtWE7n2Kv_CE_qgkmQpp6N09iwlfwDcs1RCqBWkeaOJxoC4w9HbC1yBEOw6mnmqBWHiQ-l_tvi3pwVYuwE-S3lwZackxkCInE7qYbsb3rLdmeDxQVMhpTigZYrwY8" alt="Instalación de plomería con colectores de cobre, manómetros y bomba presurizadora" class="w-full h-full object-cover" data-stitch-original-src="4061c2e385107a2a===../../images/service_plumbing.jpg">
+            </div>
+            <header class="p-gutter-lg pb-gutter-sm flex items-baseline justify-between gap-gutter-md">
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Plomería y gas</h3>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-secondary tabular-nums">MAT. 3190-P</span>
+            </header>
+            <div class="px-gutter-lg pb-gutter-lg">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Bombas presurizadoras, termofusión, detección de pérdidas y cañerías habilitadas.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Trayectoria & Matrícula Strip -->
+      <section id="trayectoria" class="bg-light-surface-container-low border-y border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg py-section-lg grid grid-cols-12 gap-gutter-xl items-center">
+          <div class="col-span-5">
+            <div class="w-full h-[480px] overflow-hidden border border-light-outline-variant bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCRAqFUOFU0rLQLe6ETwLfZ24KFbUZd0WTDeMJmfJim0xl-5F0ooHh-5mbW3gdY41bfoGf3xybGwIChohbEW3f-k34749kFPBv9lRxwxvk0rmLAPfcgRt2UOu2FRe8uwFrDEqjEElE5FKAllJKU1A_mRu_l9CuJz1mlQVFM_5zF_6CYGi8zwHE_MmYQr8vzYeJGdblYu4vddxOo_i20x1tB2kiO2qpYE0m8BzsmcgmyoKuwfJeOtf5QX8kC9N0U" alt="Técnico matriculado de CostaPro realizando medición con multímetro en obra costera" class="w-full h-full object-cover" data-stitch-original-src="d1da18b98db9ec98===../../images/experience_craftsman.jpg">
+            </div>
+          </div>
+
+          <div class="col-span-7 flex flex-col gap-gutter-xl">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-mono text-mono-md text-light-secondary uppercase" data-design-text-token="mono-md">TRAYECTORIA EN LA COSTA</span>
+              <h2 class="font-headline text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+                Oficio constructor y nueva matrícula habilitante
+              </h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+                Empezamos construyendo y reformando casas en Pinamar hace más de 25 años; hoy sumamos matrículas oficiales para resolver obra e instalaciones en un solo equipo.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-3 gap-gutter-lg pt-gutter-lg border-t border-light-outline-variant">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-display text-display-md text-light-primary tabular-nums" data-design-text-token="display-md">+25</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Años en Pinamar</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-display text-display-md text-light-primary tabular-nums" data-design-text-token="display-md">24/7</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Guardia de urgencias</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-display text-display-md text-light-primary tabular-nums" data-design-text-token="display-md">100%</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Firmado y matriculado</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sectores (3-Tile Showcase) -->
+      <section id="sectores" class="max-w-7xl mx-auto px-gutter-lg py-section-lg">
+        <div class="flex items-end justify-between gap-gutter-lg pb-gutter-lg border-b border-light-outline-variant mb-gutter-xl">
+          <div>
+            <span class="font-mono text-mono-md text-light-secondary uppercase" data-design-text-token="mono-md">ALCANCE</span>
+            <h2 class="font-headline text-display-md text-light-on-surface mt-gutter-xs" data-design-text-token="display-md">Dónde trabajamos</h2>
+          </div>
+          <span class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md">PINAMAR · CARILÓ · OSTENDE · VALERIA</span>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-none flex flex-col h-full">
+            <div class="w-full h-60 overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB-24Tmmml6igqy5fedFIaAPIntsD9QUqX4YvO1R15y9qJLFl7h5WCaSOCRg1T6dNPrq6coFYaF6AC3QLNhtf-PaVmQ0L_7HmJkVysQwgPrX3uCYW_lQoF-dhMV113C6Y0YIwNBle0pe5e5DPrEForgC9_XzC3xncMlGV-GM56uiIAlj09V2EWN7KjNr7iINMBuDDFnUgylJ6S56Z6zwDNk6G2WXLlW9AAAN5nfdK_E2qb-Oo91h7ZG9zuO" alt="Casa residencial en zona de pinos en Pinamar" class="w-full h-full object-cover" data-stitch-original-src="e119fffc01305cb7===../../images/hero_coastal_villa.jpg">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Casas y chalets</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Reparaciones rápidas y puesta a punto de temporada.</p>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-none flex flex-col h-full">
+            <div class="w-full h-60 overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAf1ZMVPERF6dYoenNJNaCEX4iTB07DoyL1iImhYe_jg-wGMkSPTMJ9MZtAsCnUNgZcXHgZo_88ykZE44f8NHXcMppuMp01MCwM12YYi5dbqw43XH1dayAxIxLrVU8B0GQ8bnzCPP6ZhjG2b9GHqkDh0TrbjhTgSLAAWXaCrS9U_l9d38yewnL5bIxZgVy17dTWp1kakTRTEk-pyulExSOcJOQrNcIODV4Os1JPDOHrZjbiNE-W54SJPJQ" alt="Edificio de departamentos en Pinamar" class="w-full h-full object-cover" data-stitch-original-src="326c3d7a82ba38e9===../../images/sector_buildings.jpg">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Edificios y consorcios</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Abonos de mantenimiento para bombas y tableros comunes.</p>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-none flex flex-col h-full">
+            <div class="w-full h-60 overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAIaJ8tVAPBU2XH9AjHHXF_4QTV7xOjktL5WK-o1Y_w96ZIr0CGFoood7Zv72cX0lo0jdY2DTwQyT9EQ_mdLYt9rGpXDXvn9law3GmiA1QxlePGQjJYq-c2pD4kIxQHyliGBX140OcKp9Bj19TwVT_QXRuKPnBZSW7YKe_ZxJS7uNVwVzj1hxmqVMihklnk8zZZRXMiXABbpTGoPaHpIXN3-v-VKfA7Xqmn2Q-nMVc2AAI8JfGly3BaTng" alt="Local comercial y obra nueva en la costa" class="w-full h-full object-cover" data-stitch-original-src="ccb3241945c8a5e7===../../images/sector_commercial.jpg">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Locales y obras nuevas</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Instalación integral de principio a fin bajo plano.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Direct Contact Band -->
+      <section class="bg-light-primary text-light-on-primary">
+        <div class="max-w-7xl mx-auto px-gutter-lg py-section-sm flex items-center justify-between gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-md text-light-on-primary-container uppercase" data-design-text-token="mono-md">ATENCIÓN DIRECTA EN PINAMAR</span>
+            <h2 class="font-headline text-headline-lg text-light-on-primary" data-design-text-token="headline-lg">¿Tenés una urgencia o necesitás presupuesto?</h2>
+          </div>
+
+          <div class="flex items-center gap-gutter-md shrink-0">
+            <a href="tel:+5492254418920" class="inline-flex items-center justify-center gap-gutter-sm bg-light-secondary-container text-light-on-secondary-container px-gutter-lg py-gutter-md rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-90">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+              <span class="tabular-nums" data-design-text-token="label-lg">2254 41-8920</span>
+            </a>
+
+            <a href="https://wa.me/5492254418920" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary-container text-light-on-primary border border-light-on-primary-container px-gutter-lg py-gutter-md rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-lowest hover:text-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">Escribir por WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-lg flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-baseline gap-gutter-sm">
+          <span class="font-display text-title-md text-light-primary" data-design-text-token="title-md">CostaPro</span>
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Servicios electro-gas</span>
+        </div>
+        <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">MAT. 4821-E · 3190-P · PINAMAR, BS. AS.</span>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>
